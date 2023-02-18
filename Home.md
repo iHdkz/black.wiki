@@ -1,1 +1,1 @@
-[お茶の水女子大学の浅井健一教授](http://pllab.is.ocha.ac.jp/~asai/)の開発した自己反映計算言語[Black](http://pllab.is.ocha.ac.jp/~asai/Black/)もモジュール化を目指す。
+[お茶の水女子大学の浅井健一教授](http://pllab.is.ocha.ac.jp/~asai/)の開発した自己反映計算言語[Black](http://pllab.is.ocha.ac.jp/~asai/Black/)のモジュール化を目指す。
