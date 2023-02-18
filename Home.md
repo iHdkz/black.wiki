@@ -2,4 +2,5 @@
 
 ### 参考文献
 * [部分評価を使った自己反映言語のコンパイル](http://pllab.is.ocha.ac.jp/~asai/jpapers/ppl/nakagawa04.pdf)
+* [再利用可能な拡張機構を備えた言語処理系](https://dspace.jaist.ac.jp/dspace/bitstream/10119/908/3/1184paper.pdf)
 * [Semantic Lego](https://github.com/davidespinosa01/papers)
