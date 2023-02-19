@@ -9,6 +9,14 @@
 | ---- | ---- |
 |  empty-env  |  TD  |
 |  make-pairs |  TD  |
+|  extend     |  TD  |
+|  can-receive? |  TD  |
+|  get | TD |
+|  set-value! | TD |
+|  define-value | TD |
+|  search | TD |
+|  copy | TD |
+|  get-global-env | TD |
 ### 参考文献
 * [Structure and Interpretation of Computer Programs 2nd ed.](https://web.mit.edu/6.001/6.037/sicp.pdf)
 * [部分評価を使った自己反映言語のコンパイル](http://pllab.is.ocha.ac.jp/~asai/jpapers/ppl/nakagawa04.pdf)
